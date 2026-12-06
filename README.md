@@ -74,11 +74,25 @@ The target variable is `MedHouseVal`, representing the median house value.
 The exploratory analysis included:
 
 - Dataset inspection and descriptive statistics.
+- Data quality assessment.
 - Missing value analysis.
+- Duplicate row detection.
+- Data type verification.
 - Feature distribution visualizations.
 - Outlier detection using the IQR method.
 - Correlation analysis.
 - Analysis of relationships between features and the target variable.
+
+### Data Quality Assessment
+
+The initial data quality checks confirmed that:
+
+- The dataset contains 20,640 rows and 9 columns.
+- No missing values were detected.
+- No duplicate rows were found.
+- All 9 columns have numerical (`float64`) data types.
+
+No initial data cleaning operation was required.
 
 No observations were removed during the outlier analysis.
 
