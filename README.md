@@ -233,7 +233,7 @@ jupyter notebook
 
 Open `notebooks/house_price_prediction.ipynb`.
 
-## 14. Future Improvements
+## 14. Future Improvements needed
 
 - Test additional regression algorithms.
 - Perform hyperparameter optimization.
