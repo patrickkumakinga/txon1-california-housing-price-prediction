@@ -239,8 +239,6 @@ Open `notebooks/house_price_prediction.ipynb`.
 - Perform hyperparameter optimization.
 - Improve prediction accuracy.
 - Explore feature engineering.
-- Apply the knowledge gained to housing data from Kinshasa.
 
-## 15. Author
 
-Machine Learning Project – California Housing Price Prediction.
+*Machine Learning Project – California Housing Price Prediction.*
